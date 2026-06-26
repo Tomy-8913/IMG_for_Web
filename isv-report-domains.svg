@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 820">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap');
+      text { font-family: 'JetBrains Mono', 'Noto Sans SC', 'PingFang SC', sans-serif; }
+    </style>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+    </pattern>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="820" fill="#0f172a"/>
+  <rect width="1100" height="820" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="550" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="2">NVIDIA ISV 認證 — 四大產業領域</text>
+  <text x="550" y="68" fill="#94a3b8" font-size="11" text-anchor="middle">52 款認證軟體橫跨建築、製造、模擬與媒體娛樂四大核心領域</text>
+
+  <!-- Top center: ISV Certification Hub -->
+  <g transform="translate(550, 100)">
+    <rect x="-130" y="-22" width="260" height="44" rx="22" fill="#0f172a"/>
+    <rect x="-130" y="-22" width="260" height="44" rx="22" fill="rgba(8,51,68,0.6)" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"/>
+    <text x="0" y="5" fill="white" font-size="14" font-weight="700" text-anchor="middle">NVIDIA ISV 認證生態</text>
+  </g>
+
+  <!-- Branch lines to 4 domains -->
+  <path d="M 440 144 L 140 190" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 530 144 L 530 190" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 620 144 L 620 190" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 660 144 L 960 190" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- ============ DOMAIN 1: AEC (Left) ============ -->
+  <g transform="translate(40, 195)">
+    <!-- Domain header -->
+    <rect x="0" y="0" width="200" height="52" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="200" height="52" rx="8" fill="rgba(8,51,68,0.5)" stroke="#22d3ee" stroke-width="2"/>
+    <text x="100" y="22" fill="white" font-size="13" font-weight="700" text-anchor="middle">AEC</text>
+    <text x="100" y="38" fill="#22d3ee" font-size="9" text-anchor="middle">建築 · 工程 · 營造</text>
+
+    <!-- Sub-items -->
+    <g transform="translate(0, 65)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🏗 AutoCAD</text>
+    </g>
+    <g transform="translate(0, 98)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">📐 MicroStation</text>
+    </g>
+    <g transform="translate(0, 131)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🏢 Revit (BIM)</text>
+    </g>
+    <g transform="translate(0, 164)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🔩 ALLPLAN</text>
+    </g>
+    <g transform="translate(0, 197)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🌿 Vectorworks</text>
+    </g>
+    <g transform="translate(0, 230)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🌐 iTwin Platform</text>
+    </g>
+    <g transform="translate(0, 263)">
+      <rect x="0" y="0" width="200" height="28" rx="5" fill="rgba(8,51,68,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🎬 LumenRT</text>
+    </g>
+  </g>
+
+  <!-- ============ DOMAIN 2: Manufacturing (Mid-Left) ============ -->
+  <g transform="translate(350, 195)">
+    <!-- Domain header -->
+    <rect x="0" y="0" width="270" height="52" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="270" height="52" rx="8" fill="rgba(6,78,59,0.5)" stroke="#34d399" stroke-width="2"/>
+    <text x="135" y="22" fill="white" font-size="13" font-weight="700" text-anchor="middle">製造設計</text>
+    <text x="135" y="38" fill="#34d399" font-size="9" text-anchor="middle">CAD / CAM / PLM</text>
+
+    <!-- Sub-items - row 1 -->
+    <g transform="translate(0, 65)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">✈️ CATIA v5</text>
+    </g>
+    <g transform="translate(140, 65)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🔄 3DEXPERIENCE</text>
+    </g>
+    <g transform="translate(0, 98)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">⚙️ NX (Siemens)</text>
+    </g>
+    <g transform="translate(140, 98)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">📦 Creo Parametric</text>
+    </g>
+    <g transform="translate(0, 131)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🔧 SOLIDWORKS</text>
+    </g>
+    <g transform="translate(140, 131)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🛠️ Inventor</text>
+    </g>
+    <g transform="translate(0, 164)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">📐 Solid Edge</text>
+    </g>
+    <g transform="translate(140, 164)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">☁️ Fusion 360</text>
+    </g>
+    <g transform="translate(0, 197)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🚗 Alias</text>
+    </g>
+    <g transform="translate(140, 197)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🎨 ICEM Surf</text>
+    </g>
+    <g transform="translate(0, 230)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🖼️ VRED</text>
+    </g>
+    <g transform="translate(140, 230)">
+      <rect x="0" y="0" width="130" height="28" rx="5" fill="rgba(6,78,59,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🏭 Tecnomatix</text>
+    </g>
+  </g>
+
+  <!-- ============ DOMAIN 3: CAE Simulation (Mid-Right) ============ -->
+  <g transform="translate(710, 195)">
+    <!-- Domain header -->
+    <rect x="0" y="0" width="250" height="52" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="250" height="52" rx="8" fill="rgba(76,29,149,0.5)" stroke="#a78bfa" stroke-width="2"/>
+    <text x="125" y="22" fill="white" font-size="13" font-weight="700" text-anchor="middle">模擬分析</text>
+    <text x="125" y="38" fill="#a78bfa" font-size="9" text-anchor="middle">CAE · 計量學 · 能源</text>
+
+    <g transform="translate(0, 65)">
+      <rect x="0" y="0" width="120" height="28" rx="5" fill="rgba(76,29,149,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">💨 Fluent (CFD)</text>
+    </g>
+    <g transform="translate(130, 65)">
+      <rect x="0" y="0" width="120" height="28" rx="5" fill="rgba(76,29,149,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🔩 Mechanical (FEA)</text>
+    </g>
+    <g transform="translate(0, 98)">
+      <rect x="0" y="0" width="120" height="28" rx="5" fill="rgba(76,29,149,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🔧 Adams (MBD)</text>
+    </g>
+    <g transform="translate(130, 98)">
+      <rect x="0" y="0" width="120" height="28" rx="5" fill="rgba(76,29,149,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">🛢️ Petrel (E&amp;P)</text>
+    </g>
+    <g transform="translate(0, 131)">
+      <rect x="0" y="0" width="120" height="28" rx="5" fill="rgba(76,29,149,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">📏 PolyWorks</text>
+    </g>
+    <g transform="translate(130, 131)">
+      <rect x="0" y="0" width="120" height="28" rx="5" fill="rgba(76,29,149,0.25)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="18" fill="#e2e8f0" font-size="10" font-weight="500">📊 MSC Software</text>
+    </g>
+  </g>
+
+  <!-- ============ DOMAIN 4: Media & Entertainment (Right) ============ -->
+  <g transform="translate(50, 530)">
+    <!-- Domain header -->
+    <rect x="0" y="0" width="1000" height="52" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="1000" height="52" rx="8" fill="rgba(120,53,15,0.4)" stroke="#fbbf24" stroke-width="2"/>
+    <text x="500" y="22" fill="white" font-size="14" font-weight="700" text-anchor="middle">媒體與娛樂（M&amp;E）</text>
+    <text x="500" y="38" fill="#fbbf24" font-size="10" text-anchor="middle">3D 建模 · 動畫 · 特效 · 影片後製 · 虛擬製作 · 渲染引擎</text>
+
+    <!-- Sub-category: 3D Modeling -->
+    <g transform="translate(0, 65)">
+      <rect x="0" y="0" width="230" height="22" rx="4" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="0.5"/>
+      <text x="10" y="15" fill="#fbbf24" font-size="10" font-weight="600">3D 建模與動畫</text>
+    </g>
+    <g transform="translate(0, 92)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Maya | 3ds Max | Houdini</text>
+    </g>
+    <g transform="translate(0, 120)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Blender | Cinema 4D | Zbrush</text>
+    </g>
+
+    <!-- Sub-category: Rendering -->
+    <g transform="translate(255, 65)">
+      <rect x="0" y="0" width="230" height="22" rx="4" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="0.5"/>
+      <text x="10" y="15" fill="#fbbf24" font-size="10" font-weight="600">渲染引擎</text>
+    </g>
+    <g transform="translate(255, 92)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Arnold | Chaos V-Ray</text>
+    </g>
+    <g transform="translate(255, 120)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Cycles | Redshift</text>
+    </g>
+
+    <!-- Sub-category: Video Post -->
+    <g transform="translate(510, 65)">
+      <rect x="0" y="0" width="230" height="22" rx="4" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="0.5"/>
+      <text x="10" y="15" fill="#fbbf24" font-size="10" font-weight="600">影片後製與合成</text>
+    </g>
+    <g transform="translate(510, 92)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Premiere | After Effects</text>
+    </g>
+    <g transform="translate(510, 120)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">DaVinci Resolve | NUKE</text>
+    </g>
+
+    <!-- Sub-category: Virtual Production -->
+    <g transform="translate(765, 65)">
+      <rect x="0" y="0" width="235" height="22" rx="4" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="0.5"/>
+      <text x="10" y="15" fill="#fbbf24" font-size="10" font-weight="600">虛擬製作與廣播</text>
+    </g>
+    <g transform="translate(765, 92)">
+      <rect x="0" y="0" width="235" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Unreal Engine | eStudio</text>
+    </g>
+    <g transform="translate(765, 120)">
+      <rect x="0" y="0" width="235" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Flame | Mistika | Media Composer</text>
+    </g>
+
+    <!-- Texture sub-category -->
+    <g transform="translate(0, 155)">
+      <rect x="0" y="0" width="230" height="22" rx="4" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="0.5"/>
+      <text x="10" y="15" fill="#fbbf24" font-size="10" font-weight="600">材質與紋理</text>
+    </g>
+    <g transform="translate(0, 182)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Substance 3D (Designer/Painter/Sampler/Stager/Modeler)</text>
+    </g>
+
+    <!-- Adobe CC sub-category -->
+    <g transform="translate(255, 155)">
+      <rect x="0" y="0" width="230" height="22" rx="4" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="0.5"/>
+      <text x="10" y="15" fill="#fbbf24" font-size="10" font-weight="600">Adobe Creative Cloud</text>
+    </g>
+    <g transform="translate(255, 182)">
+      <rect x="0" y="0" width="230" height="24" rx="4" fill="rgba(120,53,15,0.2)" stroke="#1e293b" stroke-width="1"/>
+      <text x="10" y="16" fill="#e2e8f0" font-size="10">Photoshop | Illustrator | Lightroom</text>
+    </g>
+  </g>
+
+  <!-- Branch lines from M&E (since it's below, it's a wider branch) -->
+  <path d="M 550 144 L 550 450" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 100 450 L 1000 450" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 100 450 L 100 525" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+  <path d="M 550 450 L 550 525" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+  <path d="M 1000 450 L 1000 525" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+
+</svg>

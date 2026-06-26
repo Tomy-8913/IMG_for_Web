@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap');
+      text { font-family: 'JetBrains Mono', 'Noto Sans SC', 'PingFang SC', sans-serif; }
+    </style>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-cyan" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#22d3ee"/>
+    </marker>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="620" fill="#0f172a"/>
+  <rect width="900" height="620" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="450" y="45" fill="white" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="2">ISV 認證技術內涵</text>
+  <text x="450" y="68" fill="#94a3b8" font-size="11" text-anchor="middle">認證究竟測試了什麼？— 四大核心檢核項目</text>
+
+  <!-- Flow arrow from top entry -->
+  <path d="M 450 95 L 450 130" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arrow-cyan)" filter="url(#glow)"/>
+
+  <!-- Entry point -->
+  <g transform="translate(450, 95)">
+    <rect x="-90" y="-16" width="180" height="32" rx="16" fill="#0f172a"/>
+    <rect x="-90" y="-16" width="180" height="32" rx="16" fill="rgba(8,51,68,0.5)" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="0" y="5" fill="#22d3ee" font-size="11" font-weight="600" text-anchor="middle">ISV 認證測試流程</text>
+  </g>
+
+  <!-- Down arrow from entry -->
+  <path d="M 450 127 L 450 155" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Split arrows to 4 test items -->
+  <path d="M 450 155 L 450 175" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="140" y1="175" x2="760" y2="175" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="140" y1="175" x2="140" y2="210" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="393" y1="175" x2="393" y2="210" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="507" y1="175" x2="507" y2="210" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="760" y1="175" x2="760" y2="210" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- ======= Test Item 1: 繪圖管線精確度 ======= -->
+  <g transform="translate(50, 215)">
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="rgba(8,51,68,0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="90" y="24" fill="white" font-size="12" font-weight="600" text-anchor="middle">繪圖管線精確度</text>
+    <text x="90" y="42" fill="#22d3ee" font-size="9" text-anchor="middle">Graphics Pipeline Accuracy</text>
+  </g>
+
+  <!-- Description box 1 -->
+  <g transform="translate(50, 285)">
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="rgba(30,41,59,0.5)" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="22" fill="#94a3b8" font-size="10">✓ 線框渲染無鋸齒斷裂</text>
+    <text x="15" y="42" fill="#94a3b8" font-size="10">✓ OpenGL 擴充指令支援</text>
+    <text x="15" y="62" fill="#94a3b8" font-size="10">✓ 高品質反鋸齒顯示</text>
+    <text x="15" y="82" fill="#94a3b8" font-size="10">✓ 著色器正確編譯執行</text>
+    <text x="15" y="110" fill="#64748b" font-size="9">影響：CAD 線框顯示、</text>
+    <text x="15" y="124" fill="#64748b" font-size="9">曲線連續性評估</text>
+  </g>
+
+  <!-- ======= Test Item 2: 浮點運算正確性 ======= -->
+  <g transform="translate(303, 215)">
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="rgba(6,78,59,0.4)" stroke="#34d399" stroke-width="1.5"/>
+    <text x="90" y="24" fill="white" font-size="12" font-weight="600" text-anchor="middle">浮點運算正確性</text>
+    <text x="90" y="42" fill="#34d399" font-size="9" text-anchor="middle">FP Precision</text>
+  </g>
+
+  <!-- Description box 2 -->
+  <g transform="translate(303, 285)">
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="rgba(30,41,59,0.5)" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="22" fill="#94a3b8" font-size="10">✓ FP64/FP32 完全一致</text>
+    <text x="15" y="42" fill="#94a3b8" font-size="10">✓ CUDA 求解器結果驗證</text>
+    <text x="15" y="62" fill="#94a3b8" font-size="10">✓ GPU = CPU 運算一致性</text>
+    <text x="15" y="82" fill="#94a3b8" font-size="10">✓ 稀疏矩陣求解加速</text>
+    <text x="15" y="110" fill="#64748b" font-size="9">影響：Ansys CFD/FEA、</text>
+    <text x="15" y="124" fill="#64748b" font-size="9">結構模擬結果可信度</text>
+  </g>
+
+  <!-- ======= Test Item 3: 記憶體管理 ======= -->
+  <g transform="translate(556, 215)">
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="rgba(76,29,149,0.4)" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="90" y="24" fill="white" font-size="12" font-weight="600" text-anchor="middle">記憶體管理</text>
+    <text x="90" y="42" fill="#a78bfa" font-size="9" text-anchor="middle">Memory Management</text>
+  </g>
+
+  <!-- Description box 3 -->
+  <g transform="translate(556, 285)">
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="rgba(30,41,59,0.5)" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="22" fill="#94a3b8" font-size="10">✓ 48h+ 長時間穩定性測試</text>
+    <text x="15" y="42" fill="#94a3b8" font-size="10">✓ VRAM 洩漏檢測</text>
+    <text x="15" y="62" fill="#94a3b8" font-size="10">✓ 大容量點雲資料處理</text>
+    <text x="15" y="82" fill="#94a3b8" font-size="10">✓ 3D 紋理記憶體優化</text>
+    <text x="15" y="110" fill="#64748b" font-size="9">影響：Petrel 體積渲染、</text>
+    <text x="15" y="124" fill="#64748b" font-size="9">PolyWorks 點雲檢測</text>
+  </g>
+
+  <!-- ======= Test Item 4: 多 GPU 擴展性 ======= -->
+  <g transform="translate(670, 215)">
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="55" rx="8" fill="rgba(120,53,15,0.3)" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="90" y="24" fill="white" font-size="12" font-weight="600" text-anchor="middle">多 GPU 擴展性</text>
+    <text x="90" y="42" fill="#fbbf24" font-size="9" text-anchor="middle">Multi-GPU Scaling</text>
+  </g>
+
+  <!-- Description box 4 -->
+  <g transform="translate(670, 285)">
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="#0f172a"/>
+    <rect x="0" y="0" width="180" height="130" rx="6" fill="rgba(30,41,59,0.5)" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="22" fill="#94a3b8" font-size="10">✓ NVLink/SLI 效能增益</text>
+    <text x="15" y="42" fill="#94a3b8" font-size="10">✓ Genlock 訊號同步</text>
+    <text x="15" y="62" fill="#94a3b8" font-size="10">✓ 虛擬製作幀率穩定</text>
+    <text x="15" y="82" fill="#94a3b8" font-size="10">✓ 叢集渲染擴充線性度</text>
+    <text x="15" y="110" fill="#64748b" font-size="9">影響：VRED VR 90fps、</text>
+    <text x="15" y="124" fill="#64748b" font-size="9">Unreal 虛擬製作</text>
+  </g>
+
+  <!-- Bottom: convergence -->
+  <path d="M 140 440 L 140 470" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 393 440 L 393 470" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 556 440 L 556 470" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 760 440 L 760 470" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="140" y1="470" x2="760" y2="470" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M 450 470 L 450 500" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arrow-cyan)" filter="url(#glow)"/>
+
+  <!-- Result box -->
+  <g transform="translate(300, 510)">
+    <rect x="0" y="0" width="300" height="50" rx="8" fill="#0f172a"/>
+    <rect x="0" y="0" width="300" height="50" rx="8" fill="rgba(8,51,68,0.5)" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="150" y="22" fill="white" font-size="12" font-weight="600" text-anchor="middle">✅ 企業版驅動程式發布</text>
+    <text x="150" y="38" fill="#22d3ee" font-size="10" text-anchor="middle">Enterprise Driver Certification</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(50, 510)">
+    <rect x="0" y="0" width="220" height="65" rx="6" fill="#0f172a" opacity="0.8"/>
+    <rect x="0" y="0" width="220" height="65" rx="6" fill="none" stroke="#334155" stroke-width="1"/>
+    <text x="15" y="18" fill="#94a3b8" font-size="9" font-weight="600">測試涵蓋範圍</text>
+    <rect x="15" y="28" width="12" height="8" rx="2" fill="rgba(8,51,68,0.6)" stroke="#22d3ee" stroke-width="1"/>
+    <text x="34" y="36" fill="#94a3b8" font-size="8">顯示功能</text>
+    <rect x="90" y="28" width="12" height="8" rx="2" fill="rgba(6,78,59,0.6)" stroke="#34d399" stroke-width="1"/>
+    <text x="109" y="36" fill="#94a3b8" font-size="8">計算正確性</text>
+    <rect x="15" y="44" width="12" height="8" rx="2" fill="rgba(76,29,149,0.6)" stroke="#a78bfa" stroke-width="1"/>
+    <text x="34" y="52" fill="#94a3b8" font-size="8">記憶體穩定</text>
+    <rect x="90" y="44" width="12" height="8" rx="2" fill="rgba(120,53,15,0.6)" stroke="#fbbf24" stroke-width="1"/>
+    <text x="109" y="52" fill="#94a3b8" font-size="8">擴展性</text>
+  </g>
+</svg>
